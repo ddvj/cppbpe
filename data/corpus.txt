@@ -1,0 +1,31 @@
+The quick brown fox jumps over the lazy dog. Pack my box with five dozen liquor jugs.
+
+Byte Pair Encoding (BPE) is a subword tokenization algorithm widely used in modern
+large language models. It starts from individual bytes and iteratively merges the
+most frequent adjacent pair into a new token, building up a vocabulary of common
+subword units. The cl100k_base tokenizer powers GPT-3.5 and GPT-4.
+
+def fibonacci(n: int) -> int:
+    a, b = 0, 1
+    for _ in range(n):
+        a, b = b, a + b
+    return a
+
+template <typename T>
+constexpr T clamp(T v, T lo, T hi) { return v < lo ? lo : (v > hi ? hi : v); }
+
+In mathematics, the sum 1 + 2 + 3 + ... + n equals n(n+1)/2, and e^(i*pi) + 1 = 0.
+The integral of x^2 from 0 to 1 is 1/3. Consider f(x) = 2x^3 - 5x + 7.
+
+Numbers and money: 1,234,567.89 dollars, 42 items, year 2024, phone (555) 123-4567.
+
+Contractions: don't, can't, won't, I'll, we've, you're, it's, she'd, they're.
+
+Unicode mix: café, naïve, résumé, Zürich, façade, jalapeño, smörgåsbord.
+中文测试：这是一段中文文本，用于测试分词器。 日本語のテキストもテストします。
+한국어 문장입니다. Здравствуй, мир! Γειά σου Κόσμε! مرحبا بالعالم.
+Emoji: 🌍 🚀 🎉 👍🏽 🇺🇸 — and combining marks like é (e + ́).
+
+Whitespace   handling	with	tabs   and    multiple     spaces.
+URLs and code: https://example.com/path?query=1&other=2#fragment
+JSON: {"key": "value", "nums": [1, 2, 3], "nested": {"a": true, "b": null}}

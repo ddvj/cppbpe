@@ -1,0 +1,15 @@
+[package]
+name = "tiktoken_bench"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tiktoken = { path = "tiktoken" }   # OpenAI's Rust core (pure Rust, no python feature)
+base64 = "0.22"
+rayon = "1"
+rustc-hash = "2"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

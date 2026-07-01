@@ -1,0 +1,19 @@
+# build output
+build/
+
+# python venv for the tiktoken oracle
+.venv/
+
+# generated / downloaded data (regenerate via scripts/)
+data/cl100k_base.tiktoken
+data/oracle.tsv
+data/bench_en.txt
+data/bench_code.txt
+
+# rust baseline clone + build artifacts
+bench/tiktoken_baseline/tiktoken/
+bench/tiktoken_baseline/target/
+bench/tiktoken_baseline/Cargo.lock
+
+# macOS
+.DS_Store
